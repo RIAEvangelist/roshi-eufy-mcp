@@ -1,0 +1,29 @@
+{
+  "name": "roshi-eufy-mcp",
+  "displayName": "Roshi's Eufy & Camera Evidence MCP",
+  "version": "0.1.0",
+  "description": "100% local, home-testable Eufy Security & camera evidence Safe Vault with contemporaneous photo/person-ID/transcript reasoning, chained SHA-256 custody ledger, forensic report writer, CLI, and Studio dashboard.",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-eufy-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-eufy-mcp",
+  "logo": "assets/logo.png",
+  "daemon": {
+    "port": 8828,
+    "hostname": "roshi.eufy.local",
+    "health_path": "/api/v1/health",
+    "args": [
+      "-m",
+      "eufy_mcp.cli",
+      "hosting",
+      "serve"
+    ]
+  },
+  "suggestedPrompts": [
+    "Seed and run a home-testable Eufy camera scenario in my Safe Vault and generate a forensic evidence report preview",
+    "Connect my Eufy camera archive or RTSP stream and correlate motion clips with contemporaneous photos, person IDs, and transcripts",
+    "Check Eufy Safe Vault custody chain integrity and reconcile any remotely deleted camera clips"
+  ]
+}

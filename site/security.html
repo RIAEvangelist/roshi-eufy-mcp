@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Security &amp; Custody Ledger | Roshi's Eufy MCP</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="i18n.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#mainContent">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.webp" alt="Roshi's Eufy MCP logo" width="36" height="36">
+      <span data-i18n="brand">Roshi's Eufy MCP</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" data-i18n="nav_home">Overview</a>
+      <a href="capabilities.html" data-i18n="nav_caps">Correlator &amp; Cameras</a>
+      <a href="security.html" data-i18n="nav_sec" aria-current="page">Custody &amp; Security</a>
+      <a href="setup.html" data-i18n="nav_setup">Setup &amp; CLI</a>
+      <select id="langSelect" class="lang-select" aria-label="Language">
+        <option value="en">English</option><option value="es">Espanol</option><option value="fr">Francais</option><option value="de">Deutsch</option><option value="pt">Portugues</option><option value="zh-Hans">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option><option value="ar">العربية</option>
+      </select>
+    </nav>
+  </div>
+</header>
+<main id="mainContent" class="wrap" role="main">
+  <h1>Cryptographic Security, Privacy Locks &amp; HTTP Hardening</h1>
+  <section class="grid" aria-label="Security Controls">
+    <article class="card"><h2>AES-256-GCM Vault Blobs</h2><p>Blobs are sealed with unique 96-bit nonces and <code>event_id|sha256_original</code> AAD under a Windows DPAPI or POSIX <code>0600</code> master key.</p></article>
+    <article class="card"><h2>CLI-Lockable Privacy Policy</h2><p>Camera, room, person, and regex redactions execute before local AI calls; locked policies cannot be weakened by MCP callers.</p></article>
+    <article class="card"><h2>Hardened Local Studio</h2><p>DNS-rebinding guard rejects untrusted <code>Host</code> headers with <code>421</code>, blocks Private Network Access and cross-origin mutations with <code>403</code>, and disables <code>/mcp</code> by default.</p></article>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">Roshi's Eufy &amp; Camera Evidence MCP | <a href="index.html">Overview</a></div>
+</footer>
+</body>
+</html>

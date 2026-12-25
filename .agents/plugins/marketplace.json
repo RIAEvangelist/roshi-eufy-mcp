@@ -1,0 +1,19 @@
+{
+  "name": "roshi-eufy-mcp-marketplace",
+  "interface": {
+    "displayName": "Roshi's Eufy & Camera Evidence MCP"
+  },
+  "plugins": [
+    {
+      "name": "roshi-eufy-mcp",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      }
+    }
+  ]
+}

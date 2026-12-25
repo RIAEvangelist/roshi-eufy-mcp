@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Roshi's Eufy &amp; Camera Evidence MCP</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="i18n.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#mainContent">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.webp" alt="Roshi's Eufy MCP logo" width="36" height="36">
+      <span data-i18n="brand">Roshi's Eufy MCP</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" data-i18n="nav_home" aria-current="page">Overview</a>
+      <a href="capabilities.html" data-i18n="nav_caps">Correlator &amp; Cameras</a>
+      <a href="security.html" data-i18n="nav_sec">Custody &amp; Security</a>
+      <a href="setup.html" data-i18n="nav_setup">Setup &amp; CLI</a>
+      <label for="langSelect" class="skip-link">Language</label>
+      <select id="langSelect" class="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="es">Espanol</option>
+        <option value="fr">Francais</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Portugues</option>
+        <option value="zh-Hans">中文</option>
+        <option value="ja">日本語</option>
+        <option value="ko">한국어</option>
+        <option value="hi">हिन्दी</option>
+        <option value="ar">العربية</option>
+      </select>
+    </nav>
+  </div>
+</header>
+<main id="mainContent" class="wrap" role="main">
+  <section class="hero" aria-label="Overview">
+    <div class="hero-card">
+      <div>
+        <span class="pill" data-i18n="hero_pill">Home-Testable Safe Vault | AES-256-GCM + SHA-256</span>
+        <h1 data-i18n="hero_title">Local Eufy &amp; Camera Evidence Vault with Contemporaneous AI Reasoning</h1>
+        <p data-i18n="hero_sub">Preserve Eufy clips, RTSP frames, and companion Google Camera snapshots non-destructively, correlate events with matching photos, person IDs, and transcripts, and export SHA-256 forensic reports.</p>
+      </div>
+      <img class="hero-banner" src="assets/roshi-eufy-mcp-header.webp" alt="Roshi's Eufy MCP contemporaneous evidence timeline diagram" width="600" height="200">
+    </div>
+  </section>
+  <section class="grid" aria-label="Core Capabilities">
+    <article class="card">
+      <h2>Home-Testable Out of the Box</h2>
+      <p>Run <code>seed_home_test_scenario</code> or <code>roshi-eufy-cli home-test</code> to generate valid simulated Eufy camera captures, photos, person IDs, and transcripts in seconds with zero hardware required.</p>
+    </article>
+    <article class="card">
+      <h2>Non-Destructive Custody Ledger</h2>
+      <p>Every frame or clip is sealed with AES-256-GCM and logged in a chained SHA-256 <code>custody_events</code> ledger that survives cloud event deletions or SD wipes.</p>
+    </article>
+    <article class="card">
+      <h2>Contemporaneous Reasoning &amp; Reports</h2>
+      <p>Correlates camera events with photos, person observations, and transcripts, redacting sensitive details before local Model Manager reasoning and generating SHA-256 evidence bundles.</p>
+    </article>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">Roshi's Eufy &amp; Camera Evidence MCP | MIT License | Canonical Studio: <code>https://roshi.eufy.local/</code></div>
+</footer>
+</body>
+</html>

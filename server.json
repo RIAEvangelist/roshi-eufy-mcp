@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.RIAEvangelist/roshi-eufy-mcp",
+  "description": "100% local, home-testable Eufy Security & camera evidence Safe Vault MCP with contemporaneous photo, person-ID & transcript AI reasoning and forensic SHA-256 report writer.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/RIAEvangelist/roshi-eufy-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "roshi-eufy-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

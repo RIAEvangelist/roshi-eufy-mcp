@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Capabilities &amp; Camera Integrations | Roshi's Eufy MCP</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="i18n.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#mainContent">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.webp" alt="Roshi's Eufy MCP logo" width="36" height="36">
+      <span data-i18n="brand">Roshi's Eufy MCP</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" data-i18n="nav_home">Overview</a>
+      <a href="capabilities.html" data-i18n="nav_caps" aria-current="page">Correlator &amp; Cameras</a>
+      <a href="security.html" data-i18n="nav_sec">Custody &amp; Security</a>
+      <a href="setup.html" data-i18n="nav_setup">Setup &amp; CLI</a>
+      <select id="langSelect" class="lang-select" aria-label="Language">
+        <option value="en">English</option><option value="es">Espanol</option><option value="fr">Francais</option><option value="de">Deutsch</option><option value="pt">Portugues</option><option value="zh-Hans">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option><option value="ar">العربية</option>
+      </select>
+    </nav>
+  </div>
+</header>
+<main id="mainContent" class="wrap" role="main">
+  <h1>Camera Integrations &amp; Contemporaneous Evidence Correlator</h1>
+  <section class="grid" aria-label="Supported Sources">
+    <article class="card"><h2>Simulated Home Fixture</h2><p>Realistic local test suite generating doorbell/floodlight frames, sidecars, handheld photos, person IDs, and transcripts for zero-hardware QA.</p></article>
+    <article class="card"><h2>RTSP &amp; HomeBase Archive</h2><p>Captures single frames from local RTSP streams via <code>ffmpeg</code> and continuously mirrors NAS/FTP/HomeBase archive folders.</p></article>
+    <article class="card"><h2>TWiN Bridge &amp; Google Cameras</h2><p>Supports signed-in <code>mysecurity.eufylife.com</code> tabs via TWiN's Bridge plus read-only snapshot imports from sibling <code>roshi-google-cameras-mcp</code>.</p></article>
+    <article class="card"><h2>Forensic Report Writer</h2><p>Dry-run-first export creates <code>report.md</code>, <code>report.html</code>, optional PDF, and SHA-256 <code>manifest.json</code> audited offline via <code>verify_evidence_bundle</code>.</p></article>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">Roshi's Eufy &amp; Camera Evidence MCP | <a href="index.html">Overview</a></div>
+</footer>
+</body>
+</html>

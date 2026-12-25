@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Setup &amp; CLI | Roshi's Eufy MCP</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="i18n.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#mainContent">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.webp" alt="Roshi's Eufy MCP logo" width="36" height="36">
+      <span data-i18n="brand">Roshi's Eufy MCP</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html" data-i18n="nav_home">Overview</a>
+      <a href="capabilities.html" data-i18n="nav_caps">Correlator &amp; Cameras</a>
+      <a href="security.html" data-i18n="nav_sec">Custody &amp; Security</a>
+      <a href="setup.html" data-i18n="nav_setup" aria-current="page">Setup &amp; CLI</a>
+      <select id="langSelect" class="lang-select" aria-label="Language">
+        <option value="en">English</option><option value="es">Espanol</option><option value="fr">Francais</option><option value="de">Deutsch</option><option value="pt">Portugues</option><option value="zh-Hans">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option><option value="ar">العربية</option>
+      </select>
+    </nav>
+  </div>
+</header>
+<main id="mainContent" class="wrap" role="main">
+  <h1>Quick Setup &amp; CLI Workflow</h1>
+  <article class="card">
+    <h2>Run Home-Testable Verification in 4 Commands</h2>
+    <pre><code>python bootstrap_mcp.py --cli doctor
+python bootstrap_mcp.py --cli home-test
+python bootstrap_mcp.py --cli correlate --window-seconds 300
+python bootstrap_mcp.py --cli report --dry-run</code></pre>
+    <p>Open <code>https://roshi.eufy.local/</code> via Server Manager or launch interactively with <code>roshi-eufy-cli hosting serve</code>.</p>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">Roshi's Eufy &amp; Camera Evidence MCP | <a href="index.html">Overview</a></div>
+</footer>
+</body>
+</html>

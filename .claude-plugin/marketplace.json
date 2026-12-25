@@ -1,0 +1,20 @@
+{
+  "name": "roshi-eufy-mcp-marketplace",
+  "owner": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "metadata": {
+    "description": "Roshi's Eufy & Camera Evidence Safe Vault MCP plugin marketplace",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "roshi-eufy-mcp",
+      "source": "./",
+      "description": "Home-testable Eufy & camera Safe Vault with contemporaneous photo/person-ID/transcript reasoning and SHA-256 forensic report writer.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

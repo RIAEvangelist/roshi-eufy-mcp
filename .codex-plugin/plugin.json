@@ -1,0 +1,14 @@
+{
+  "name": "roshi-eufy-mcp",
+  "version": "0.1.0",
+  "description": "100% local, home-testable Eufy Security & camera evidence Safe Vault MCP with contemporaneous photo/person-ID/transcript reasoning and SHA-256 report writer.",
+  "author": {
+    "name": "RIAEvangelist (Roshi)",
+    "url": "https://github.com/RIAEvangelist"
+  },
+  "homepage": "https://riaevangelist.github.io/roshi-eufy-mcp/",
+  "repository": "https://github.com/RIAEvangelist/roshi-eufy-mcp",
+  "license": "MIT",
+  "keywords": ["eufy", "camera-vault", "evidence", "sha256", "mcp"],
+  "skills": ["./skills/roshi-eufy-mcp"]
+}
